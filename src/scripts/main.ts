@@ -231,7 +231,8 @@ function initReveals() {
     start: 'top 90%',
     once: true,
     onEnter: (els) => els.forEach((el, i) => {
-      (el as HTMLElement).style.setProperty('--d', `${i * 0.08}s`);
+      // cap the stagger: a jump down the page (an anchor, a flick) batches dozens of elements at once
+      (el as HTMLElement).style.setProperty('--d', `${Math.min(i, 5) * 0.08}s`);
       el.classList.add('is-in');
     }),
   });

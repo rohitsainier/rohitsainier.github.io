@@ -1,5 +1,5 @@
 ---
-import { site } from '../data/site';
+import { site, url } from '../data/site';
 const year = new Date().getFullYear();
 const credits = [
   ['Written, designed & engineered by', 'Rohit Saini'],
@@ -36,6 +36,8 @@ const credits = [
         <a href={site.links.apps}><span>Portfolio of apps</span><i aria-hidden="true">↗</i></a>
         <a href={site.links.medium}><span>Medium</span><i aria-hidden="true">↗</i></a>
         <a href={site.links.youtube}><span>YouTube</span><i aria-hidden="true">↗</i></a>
+        <a href={site.links.instagram}><span>Instagram</span><i aria-hidden="true">↗</i></a>
+        <a href={url('/hireme')}><span>Hire me · all links</span><i aria-hidden="true">→</i></a>
       </nav>
       <dl class="foot__credits">
         {credits.map(([k, v]) => (

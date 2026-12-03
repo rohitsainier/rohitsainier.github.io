@@ -3,6 +3,10 @@ import { site, url } from '../data/site';
 interface Props { home?: boolean }
 const { home = false } = Astro.props;
 const href = (h: string) => (home ? h : url(`/${h}`));
+const onHire = Astro.url.pathname.replace(/\/$/, '').endsWith('/hireme');
+const hire = onHire
+  ? { href: `mailto:${site.email}?subject=Project%20enquiry`, label: 'Email me' }
+  : { href: url('/hireme'), label: 'Hire me' };
 ---
 
 <header class="nav" data-nav>
@@ -31,6 +35,8 @@ const href = (h: string) => (home ? h : url(`/${h}`));
       <span class="nav__status-detail" aria-hidden="true">— {site.statusDetail}</span>
     </p>
 
+    <a class="nav__hire" href={hire.href}>{hire.label}<span aria-hidden="true">→</span></a>
+
     <button class="nav__menu" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-btn>
       <span class="sr-only">Menu</span>
       <i aria-hidden="true"></i><i aria-hidden="true"></i>
@@ -48,6 +54,7 @@ const href = (h: string) => (home ? h : url(`/${h}`));
       ))}
     </ul>
     <div class="mmenu__foot">
+      <a class="micro accent" href={hire.href}>{hire.label} →</a>
       <a class="micro" href={site.links.github}>GitHub ↗</a>
       <a class="micro" href={site.links.linkedin}>LinkedIn ↗</a>
       <a class="micro" href={`mailto:${site.email}`}>Email ↗</a>
@@ -124,6 +131,17 @@ const href = (h: string) => (home ? h : url(`/${h}`));
   }
   .nav__status:hover .nav__status-detail { max-width: 320px; }
 
+  .nav__hire {
+    display: inline-flex; align-items: center; gap: 8px;
+    height: 34px; padding: 0 14px; border-radius: 999px;
+    background: var(--accent); color: var(--accent-ink);
+    font: 500 0.6875rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap;
+    transition: background 0.3s;
+  }
+  .nav__hire span { transition: transform 0.5s var(--ease-out); }
+  .nav__hire:hover { background: var(--fg); }
+  .nav__hire:hover span { transform: translateX(3px); }
+
   .nav__menu { display: none; width: 40px; height: 40px; position: relative; border-radius: 50%; border: 1px solid var(--line-2); }
   .nav__menu i {
     position: absolute; left: 12px; right: 12px; height: 1.5px; background: var(--fg);
@@ -156,6 +174,7 @@ const href = (h: string) => (home ? h : url(`/${h}`));
     .nav__links, .nav__status-txt, .nav__status-detail { display: none; }
     .nav__status { width: 34px; padding: 0; justify-content: center; }
     .nav__menu { display: block; }
-    .nav__inner { gap: 12px; }
+    .nav__inner { gap: 10px; }
+    .mmenu__foot { flex-wrap: wrap; }
   }
 </style>

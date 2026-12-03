@@ -14,6 +14,7 @@ export const site = {
     linkedin: 'https://www.linkedin.com/in/rohitsainier/',
     medium: 'https://medium.com/@rohitsainier',
     youtube: 'https://www.youtube.com/@rohitsainier',
+    instagram: 'https://www.instagram.com/connect.stack/',
     crates: 'https://crates.io/users/rohitsainier',
     apps: 'https://rohitsainier.github.io/pages/',
   },

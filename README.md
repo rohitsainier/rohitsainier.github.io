@@ -24,6 +24,8 @@ npm run preview
 | `src/components/mini/*` | Coded, live product UIs (BharatLink, QuickKit, LinkedComment, MD to Medium, StyleSnap) |
 | `src/components/CreativeLab.astro` | Prompt → AI → MCP → software demo. Tool names are the real ones from the Blender/FreeCAD/Figma/MathViz MCP servers and FrameForge |
 | `src/pages/work/[slug].astro` | Case-study template |
+| `src/pages/hireme.astro` + `src/scripts/hireme.ts` | `/hireme`: the hire-me and all-links page. Copy, links, services and the product list are in `src/data/hireme.ts` |
+| `src/data/hireme-stats.json`, `public/media/hireme/` | The Instagram numbers, reel covers and the featured reel on `/hireme`. Written by `scripts/hireme-stats.mjs`, never by hand |
 | `public/media/` | Web-encoded video + posters. Rebuild with `bash scripts/media.sh` (reads `~/Documents/PromoVideos`) |
 | `public/ev-simulator.html` | The full standalone EV simulator (“Explore simulation”). A copy of `../saini-co/public/ev-simulator.html` — refresh it with `npm run sync:sim` |
 
@@ -33,6 +35,18 @@ npm run preview
 speech recognition → timing-aware translation → voice cloning → lip sync → mux.
 
 To swap in a new pair: replace `en.*` / `hi.*` in `public/media/hero/`, regenerate `hero-en.json` / `hero-hi.json` (word timings + peaks) and run `node scripts/vtt.mjs` for captions.
+
+## The numbers on /hireme
+
+They are a snapshot of what Robot's Stats page shows. To refresh them before a deploy, start Robot
+(`cd ~/Documents/Robot && npm start`) and run:
+
+```bash
+node scripts/hireme-stats.mjs   # reads http://localhost:4517, rewrites the JSON, covers and featured reel
+```
+
+It picks the best reel by views, so the featured video, its timeline and the hero wall follow whatever is
+winning that day. Photo credits come from each reel's `caption.txt` and are listed on the page.
 
 ## Deploy
 

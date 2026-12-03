@@ -1,0 +1,1378 @@
+{
+ "asOf": 1796287303440,
+ "first": 1794816773000,
+ "last": 1796284994000,
+ "days": 18,
+ "made": 104,
+ "posted": 98,
+ "busiestDay": 18,
+ "totals": {
+  "views": 237752,
+  "shares": 6992,
+  "saves": 906,
+  "likes": 4284,
+  "interactions": 12270
+ },
+ "accounts": [
+  {
+   "username": "connect.stack",
+   "url": "https://www.instagram.com/connect.stack/",
+   "followers": 314,
+   "followersStart": 182,
+   "history": [
+    {
+     "at": 1794837964896,
+     "followers": 182
+    },
+    {
+     "at": 1794920094314,
+     "followers": 187
+    },
+    {
+     "at": 1795017404539,
+     "followers": 188
+    },
+    {
+     "at": 1795111503384,
+     "followers": 188
+    },
+    {
+     "at": 1795178112252,
+     "followers": 188
+    },
+    {
+     "at": 1795451650676,
+     "followers": 187
+    },
+    {
+     "at": 1795530414275,
+     "followers": 187
+    },
+    {
+     "at": 1795588632230,
+     "followers": 188
+    },
+    {
+     "at": 1795765560288,
+     "followers": 187
+    },
+    {
+     "at": 1795815789864,
+     "followers": 195
+    },
+    {
+     "at": 1796148306828,
+     "followers": 201
+    },
+    {
+     "at": 1796221877045,
+     "followers": 202
+    },
+    {
+     "at": 1796286708057,
+     "followers": 314
+    }
+   ],
+   "reels": 50,
+   "views": 199830,
+   "reach": 158073,
+   "shares": 6816,
+   "saves": 843,
+   "likes": 3347,
+   "avgWatch": 10.9
+  },
+  {
+   "username": "thecontextworld",
+   "url": "https://www.instagram.com/thecontextworld/",
+   "followers": 6,
+   "followersStart": 0,
+   "history": [
+    {
+     "at": 1794920065329,
+     "followers": 0
+    },
+    {
+     "at": 1794994422609,
+     "followers": 0
+    },
+    {
+     "at": 1795111511021,
+     "followers": 1
+    },
+    {
+     "at": 1795178111631,
+     "followers": 2
+    },
+    {
+     "at": 1795451648406,
+     "followers": 2
+    },
+    {
+     "at": 1795530420655,
+     "followers": 3
+    },
+    {
+     "at": 1795588632160,
+     "followers": 3
+    },
+    {
+     "at": 1795765571186,
+     "followers": 3
+    },
+    {
+     "at": 1795815797747,
+     "followers": 3
+    },
+    {
+     "at": 1796123689261,
+     "followers": 4
+    },
+    {
+     "at": 1796221874624,
+     "followers": 6
+    },
+    {
+     "at": 1796284590528,
+     "followers": 6
+    }
+   ],
+   "reels": 42,
+   "views": 36055,
+   "reach": 31827,
+   "shares": 176,
+   "saves": 62,
+   "likes": 932,
+   "avgWatch": 13.7
+  },
+  {
+   "username": "syncartofficial",
+   "url": "https://www.instagram.com/syncartofficial/",
+   "followers": 0,
+   "followersStart": 0,
+   "history": [
+    {
+     "at": 1796221869334,
+     "followers": 0
+    },
+    {
+     "at": 1796286077883,
+     "followers": 0
+    }
+   ],
+   "reels": 6,
+   "views": 1867,
+   "reach": 1553,
+   "shares": 0,
+   "saves": 1,
+   "likes": 5,
+   "avgWatch": 4.6
+  }
+ ],
+ "best": {
+  "title": "Jio aur Accenture mil ke $480 million ka enterprise AI venture bana rahe hain 🚀",
+  "url": "https://www.instagram.com/reel/DgcfVHRBFF4/",
+  "username": "connect.stack",
+  "views": 162524,
+  "reach": 126073,
+  "shares": 6651,
+  "saves": 701,
+  "likes": 3051,
+  "watch": 16.5,
+  "video": "media/hireme/best-DgcfVHRBFF4.mp4",
+  "poster": "media/hireme/best-DgcfVHRBFF4.webp",
+  "followersBefore": 201,
+  "followersNow": 314,
+  "headlineAt": 1796209860000,
+  "source": "Reuters",
+  "startedAt": 1796211890191,
+  "finishedAt": 1796212291779,
+  "postedAt": 1796212341928
+ },
+ "reels": [
+  {
+   "at": 1794816773000,
+   "views": 1173,
+   "reach": 1005,
+   "shares": 3,
+   "watch": 7.5,
+   "account": "connect.stack",
+   "title": "Desi chip startup ko mila $24M seed round! 🇮🇳⚡",
+   "url": "https://www.instagram.com/reel/Dfy5hBykp-i/"
+  },
+  {
+   "at": 1794818430000,
+   "views": 158,
+   "reach": 143,
+   "shares": 0,
+   "watch": 4.9,
+   "account": "connect.stack",
+   "title": "Raat ko symptoms Google karne walon, ab Apple aapko study karega 👀",
+   "url": "https://www.instagram.com/reel/Dfy8qskDBFh/"
+  },
+  {
+   "at": 1794833809000,
+   "views": 471,
+   "reach": 367,
+   "shares": 2,
+   "watch": 12.7,
+   "account": "connect.stack",
+   "title": "Socho, tumhara AI ek quantum computer pe chal raha ho… phir kya? ⚛️",
+   "url": "https://www.instagram.com/reel/DfzZ7lFHIZj/"
+  },
+  {
+   "at": 1794834388000,
+   "views": 1328,
+   "reach": 1152,
+   "shares": 2,
+   "watch": 15.3,
+   "account": "connect.stack",
+   "title": "13 din mein $13,000? Matlab roz $1,000. Chalo math karte hain 👇",
+   "url": "https://www.instagram.com/reel/DfzbGDUGf1H/"
+  },
+  {
+   "at": 1794838086000,
+   "views": 180,
+   "reach": 161,
+   "shares": 0,
+   "watch": 5.8,
+   "account": "connect.stack",
+   "title": "OpenAI tak hire kar raha hai: FDE, AI ki sabse hot job, postings 800% up 🚀",
+   "url": "https://www.instagram.com/reel/DfziIpoAHdq/"
+  },
+  {
+   "at": 1794845576000,
+   "views": 175,
+   "reach": 140,
+   "shares": 0,
+   "watch": 3.5,
+   "account": "connect.stack",
+   "title": "ChatGPT ab aapki jagah shopping karega, aur aapka card number kabhi nahi dekhega 👀",
+   "url": "https://www.instagram.com/reel/DfzwbGzGKxA/"
+  },
+  {
+   "at": 1794852336000,
+   "views": 266,
+   "reach": 222,
+   "shares": 0,
+   "watch": 11.5,
+   "account": "connect.stack",
+   "title": "AI tumse smarter ho gaya, toh usse control kaun karega? 🤖",
+   "url": "https://www.instagram.com/reel/Dfz9TXHpbOZ/"
+  },
+  {
+   "at": 1794859352000,
+   "views": 1284,
+   "reach": 1126,
+   "shares": 3,
+   "watch": 15.4,
+   "account": "connect.stack",
+   "title": "Meta Muse ek AI model nahi, poori AI family hai. 816 billion parameters wala open model bhi.",
+   "url": "https://www.instagram.com/reel/Df0KrenJQ9W/"
+  },
+  {
+   "at": 1794861607000,
+   "views": 1263,
+   "reach": 1029,
+   "shares": 4,
+   "watch": 15.6,
+   "account": "connect.stack",
+   "title": "Saal 2035. Tumhari job application reject hui… kisi HR ne nahi, ek AI ne. 😶",
+   "url": "https://www.instagram.com/reel/Df0O_DejWDX/"
+  },
+  {
+   "at": 1794895258000,
+   "views": 227,
+   "reach": 193,
+   "shares": 0,
+   "watch": 10.6,
+   "account": "connect.stack",
+   "title": "Duniya ke lagbhag aadhe real-time payments sirf India mein hote hain. Credit: UPI 🇮🇳",
+   "url": "https://www.instagram.com/reel/Df1PI94jYjA/"
+  },
+  {
+   "at": 1794901317000,
+   "views": 772,
+   "reach": 617,
+   "shares": 9,
+   "watch": 9,
+   "account": "connect.stack",
+   "title": "Sirf 1 extra parameter, aur quantum model wo data bana leta hai jo normal quantum circuit nahi…",
+   "url": "https://www.instagram.com/reel/Df1avigkc__/"
+  },
+  {
+   "at": 1794912815000,
+   "views": 215,
+   "reach": 191,
+   "shares": 0,
+   "watch": 9.8,
+   "account": "thecontextworld",
+   "title": "Talent shows bahut aaye, par Samay Raina ne poocha: khud ko kitna jaante ho? 🎯",
+   "url": "https://www.instagram.com/reel/Df1wqBuCkLh/"
+  },
+  {
+   "at": 1794916058000,
+   "views": 2644,
+   "reach": 2307,
+   "shares": 5,
+   "watch": 18.3,
+   "account": "thecontextworld",
+   "title": "Gill ke paas 4 pace slots, aur 6 pacers race mein. \"Good kind of headache\" 🏏",
+   "url": "https://www.instagram.com/reel/Df124NzgauT/"
+  },
+  {
+   "at": 1794918492000,
+   "views": 140,
+   "reach": 121,
+   "shares": 0,
+   "watch": 4.1,
+   "account": "connect.stack",
+   "title": "Vercel just gave AI agents 50+ free UI building blocks 🤯 Agent-made UI ka sabse bada problem fi…",
+   "url": "https://www.instagram.com/reel/Df17f8dgh8l/"
+  },
+  {
+   "at": 1794920029000,
+   "views": 115,
+   "reach": 98,
+   "shares": 0,
+   "watch": 4.5,
+   "account": "thecontextworld",
+   "title": "NEET PG 2026 Round 2 seat allotment result aa gaya. Reporting dates yahan hain 👇",
+   "url": "https://www.instagram.com/reel/Df1-dBKFB29/"
+  },
+  {
+   "at": 1794936229000,
+   "views": 167,
+   "reach": 144,
+   "shares": 0,
+   "watch": 7.4,
+   "account": "connect.stack",
+   "title": "China ka AI backdoor band: US ne remote chip access par naya rule laaya 🚫",
+   "url": "https://www.instagram.com/reel/Df2dTlTiFrz/"
+  },
+  {
+   "at": 1794939482000,
+   "views": 1696,
+   "reach": 1507,
+   "shares": 14,
+   "watch": 12.7,
+   "account": "thecontextworld",
+   "title": "Dhoni ne 2026 mein ek bhi match nahi khela, phir bhi stadium yellow tha 💛",
+   "url": "https://www.instagram.com/reel/Df2jg-aCCHl/"
+  },
+  {
+   "at": 1794983328000,
+   "views": 1218,
+   "reach": 1038,
+   "shares": 3,
+   "watch": 16.9,
+   "account": "connect.stack",
+   "title": "Qualcomm India layoffs: Blind pe 47.7% posts ne favouritism ko blame kiya. Kaam ya manager ki p…",
+   "url": "https://www.instagram.com/reel/Df33MMzEwQs/"
+  },
+  {
+   "at": 1794994341000,
+   "views": 246,
+   "reach": 214,
+   "shares": 4,
+   "watch": 8.6,
+   "account": "connect.stack",
+   "title": "Drawer mein pada Raspberry Pi ab AI chalayega, bina cloud ke 🤖",
+   "url": "https://www.instagram.com/reel/Df4ML8KmW5N/"
+  },
+  {
+   "at": 1794996201000,
+   "views": 142,
+   "reach": 125,
+   "shares": 0,
+   "watch": 6.2,
+   "account": "connect.stack",
+   "title": "Tumhara har ChatGPT prompt ek GPU ka pasina nikalta hai. Isko kehte hain AI inference 🔥",
+   "url": "https://www.instagram.com/reel/Df4Ptz_D7pm/"
+  },
+  {
+   "at": 1795007806000,
+   "views": 275,
+   "reach": 237,
+   "shares": 64,
+   "watch": 11.5,
+   "account": "thecontextworld",
+   "title": "Pakistan final haara... phir bhi India ko guard of honour diya 👏",
+   "url": "https://www.instagram.com/reel/Df4l39xlM5j/"
+  },
+  {
+   "at": 1795008439000,
+   "views": 1917,
+   "reach": 1661,
+   "shares": 0,
+   "watch": 18.2,
+   "account": "thecontextworld",
+   "title": "India U17 ne Palestine ko 4-1 se haraya, par match ke baad racism complaint file hui.",
+   "url": "https://www.instagram.com/reel/Df4nDCpgWt-/"
+  },
+  {
+   "at": 1795024822000,
+   "views": 155,
+   "reach": 140,
+   "shares": 1,
+   "watch": 9,
+   "account": "thecontextworld",
+   "title": "19 November ko Taj Mahal ki entry bilkul FREE hai, Indian ho ya foreign 🇮🇳",
+   "url": "https://www.instagram.com/reel/Df5GUFbkYQP/"
+  },
+  {
+   "at": 1795026995000,
+   "views": 527,
+   "reach": 455,
+   "shares": 1,
+   "watch": 13,
+   "account": "thecontextworld",
+   "title": "GTA 6 ka review aa gaya, aur yeh game asal mein ek love story nikla 🥹",
+   "url": "https://www.instagram.com/reel/Df5Kbk-iulN/"
+  },
+  {
+   "at": 1795027620000,
+   "views": 158,
+   "reach": 144,
+   "shares": 0,
+   "watch": 8.8,
+   "account": "thecontextworld",
+   "title": "Relatives ko Vande Bharat mein chhodne gaye, khud 139 km door Etawah pahunch gaye 😅🚆",
+   "url": "https://www.instagram.com/reel/Df5LqHSDtVU/"
+  },
+  {
+   "at": 1795029445000,
+   "views": 638,
+   "reach": 563,
+   "shares": 0,
+   "watch": 14.9,
+   "account": "connect.stack",
+   "title": "Google ka naya Gemini 4 Hydrogen: 1M token context, sirf $1.50 per million input tokens.",
+   "url": "https://www.instagram.com/reel/Df5PHHnmQIR/"
+  },
+  {
+   "at": 1795032626000,
+   "views": 414,
+   "reach": 350,
+   "shares": 0,
+   "watch": 10.1,
+   "account": "thecontextworld",
+   "title": "England squad se bahar... aur usi raat GQ Awards ke red carpet pe Chloe Kelly 👀",
+   "url": "https://www.instagram.com/reel/Df5VMnPErtk/"
+  },
+  {
+   "at": 1795037383000,
+   "views": 261,
+   "reach": 217,
+   "shares": 0,
+   "watch": 14.1,
+   "account": "connect.stack",
+   "title": "4 bade AI chatbots, aur chaaron ne attack plans bana diye. US govt ke apne test mein.",
+   "url": "https://www.instagram.com/reel/Df5eR-Zk-T0/"
+  },
+  {
+   "at": 1795077385000,
+   "views": 144,
+   "reach": 130,
+   "shares": 0,
+   "watch": 12.2,
+   "account": "thecontextworld",
+   "title": "$135 billion ka karza, phir bhi Pakistan ko loan mil raha hai. Kaun de raha hai, aur kyun?",
+   "url": "https://www.instagram.com/reel/Df6qjmIlckN/"
+  },
+  {
+   "at": 1795083138000,
+   "views": 1455,
+   "reach": 1185,
+   "shares": 14,
+   "watch": 13.3,
+   "account": "thecontextworld",
+   "title": "Asia Cup Rising Stars: India ka pehla match kab aur kitne baje? 🏏",
+   "url": "https://www.instagram.com/reel/Df61kPEE-Dz/"
+  },
+  {
+   "at": 1795085126000,
+   "views": 149,
+   "reach": 125,
+   "shares": 0,
+   "watch": 6.2,
+   "account": "connect.stack",
+   "title": "Dimaag mein ek chhota bulge ho sakta hai, aur AI use pehle pakad sakta hai.",
+   "url": "https://www.instagram.com/reel/Df65Wlik7zd/"
+  },
+  {
+   "at": 1795113209000,
+   "views": 1653,
+   "reach": 1468,
+   "shares": 1,
+   "watch": 10.9,
+   "account": "thecontextworld",
+   "title": "Bumrah wapas aaye. NZ Tests mein pace attack ka asli imtihaan ab shuru.",
+   "url": "https://www.instagram.com/reel/Df7u639EVC4/"
+  },
+  {
+   "at": 1795156742000,
+   "views": 639,
+   "reach": 511,
+   "shares": 0,
+   "watch": 12,
+   "account": "connect.stack",
+   "title": "10 mahine, 1.35 lakh tech jobs khatam. Aur sabse bada blame: AI. Agla number kiska?",
+   "url": "https://www.instagram.com/reel/Df9B6qBD0Ie/"
+  },
+  {
+   "at": 1795172142000,
+   "views": 142,
+   "reach": 109,
+   "shares": 2,
+   "watch": 6,
+   "account": "connect.stack",
+   "title": "Free ChatGPT ka bill ab tum nahi, advertisers bharenge. Aur tum unka product ho.",
+   "url": "https://www.instagram.com/reel/Df9fR9uiMku/"
+  },
+  {
+   "at": 1795420852000,
+   "views": 60,
+   "reach": 53,
+   "shares": 0,
+   "watch": 5.1,
+   "account": "connect.stack",
+   "title": "What if your reels made themselves?",
+   "url": "https://www.instagram.com/reel/DgE5sTmHFZV/"
+  },
+  {
+   "at": 1795422653000,
+   "views": 1806,
+   "reach": 1560,
+   "shares": 7,
+   "watch": 22.2,
+   "account": "thecontextworld",
+   "title": "India ne 720 run banaye, phir bhi Wellington Test draw. Gill ne ek ghanta pehle haath kyun mila…",
+   "url": "https://www.instagram.com/reel/DgE9HFBiSuq/"
+  },
+  {
+   "at": 1795422764000,
+   "views": 129,
+   "reach": 113,
+   "shares": 0,
+   "watch": 16.4,
+   "account": "thecontextworld",
+   "title": "SRH ki CEO ne Greece mein bina pandit, bina mantra shaadi ki. Ab Chennai reception mein CM Vija…",
+   "url": "https://www.instagram.com/reel/DgE9UGHGB01/"
+  },
+  {
+   "at": 1795428054000,
+   "views": 200,
+   "reach": 181,
+   "shares": 0,
+   "watch": 16.4,
+   "account": "thecontextworld",
+   "title": "Ek 2018 ka video, aur 2026 mein Dhruv Rathee ke khilaaf non-bailable warrant. Poori kahani 👇",
+   "url": "https://www.instagram.com/reel/DgFHZR8lokp/"
+  },
+  {
+   "at": 1795428141000,
+   "views": 1160,
+   "reach": 1088,
+   "shares": 0,
+   "watch": 4.6,
+   "account": "thecontextworld",
+   "title": "Pehla Test 9 wicket se jeeta, phir captain hi bahar 😮 Ab Markram ke haath mein kaman.",
+   "url": "https://www.instagram.com/reel/DgFHmIJDdoB/"
+  },
+  {
+   "at": 1795428264000,
+   "views": 1464,
+   "reach": 1262,
+   "shares": 1,
+   "watch": 15.1,
+   "account": "thecontextworld",
+   "title": "Ek Test mein do Indian shatak aur 720 run 🔥 Par KL Rahul ka 136 itihaas kyun hai?",
+   "url": "https://www.instagram.com/reel/DgFHzj2mkV9/"
+  },
+  {
+   "at": 1795457796000,
+   "views": 1254,
+   "reach": 1105,
+   "shares": 0,
+   "watch": 27.2,
+   "account": "connect.stack",
+   "title": "Nvidia ka CEO sirf 11 din mein wapas aa gaya 😅",
+   "url": "https://www.instagram.com/reel/DgGAIYNlQQ_/"
+  },
+  {
+   "at": 1795525535000,
+   "views": 216,
+   "reach": 181,
+   "shares": 0,
+   "watch": 13,
+   "account": "connect.stack",
+   "title": "$44 billion ki deal, aur ek bhi rupaya cash mein nahi diya jaa raha.",
+   "url": "https://www.instagram.com/reel/DgIBVCtCe4G/"
+  },
+  {
+   "at": 1795529004000,
+   "views": 114,
+   "reach": 107,
+   "shares": 0,
+   "watch": 12.8,
+   "account": "thecontextworld",
+   "title": "52 ball, 204 run. Umar sirf 15 saal. Vaibhav Sooryavanshi ne aaj List A record book hila di 🔥",
+   "url": "https://www.instagram.com/reel/DgIH8qEk3Ar/"
+  },
+  {
+   "at": 1795592604000,
+   "views": 165,
+   "reach": 152,
+   "shares": 0,
+   "watch": 8.5,
+   "account": "thecontextworld",
+   "title": "15 saal, 204 off 53 balls, aur List A ke chaaron speed records ek hi ladke ke naam 🏏",
+   "url": "https://www.instagram.com/reel/DgKBRCKSOtg/"
+  },
+  {
+   "at": 1795592671000,
+   "views": 1195,
+   "reach": 1074,
+   "shares": 36,
+   "watch": 12.3,
+   "account": "thecontextworld",
+   "title": "Ladke aur ladkiyan, ek hi XI mein 🏏 Zaheer Khan ki nayi T20 league EQUAL aa rahi hai.",
+   "url": "https://www.instagram.com/reel/DgKBaeBBqXV/"
+  },
+  {
+   "at": 1795616321000,
+   "views": 41,
+   "reach": 32,
+   "shares": 0,
+   "watch": 6.1,
+   "account": "connect.stack",
+   "title": "ChatGPT ab bina pooche health reminder dega 👀 OpenAI ne 19 Nov ko Health ko Android, desktop au…",
+   "url": "https://www.instagram.com/reel/DgKug2NC185/"
+  },
+  {
+   "at": 1795616473000,
+   "views": 244,
+   "reach": 220,
+   "shares": 0,
+   "watch": 11.1,
+   "account": "connect.stack",
+   "title": "Jensen Huang 11 din mein Nvidia CEO wapas. Par India ke AI players ke liye kya badla? 👇",
+   "url": "https://www.instagram.com/reel/DgKuvrTp8DO/"
+  },
+  {
+   "at": 1795617152000,
+   "views": 1181,
+   "reach": 1038,
+   "shares": 9,
+   "watch": 12.3,
+   "account": "thecontextworld",
+   "title": "Deandra Dottin bina ek bhi shot khele OUT ho gayi! WBBL ka sabse ajeeb wicket 🤯",
+   "url": "https://www.instagram.com/reel/DgKwFEXhvFN/"
+  },
+  {
+   "at": 1795765215000,
+   "views": 240,
+   "reach": 216,
+   "shares": 0,
+   "watch": 10.1,
+   "account": "thecontextworld",
+   "title": "Rohit Sharma phir se Mumbai Indians ke captain? Reports ke hisaab se aaj shaam 5:45 PM pe annou…",
+   "url": "https://www.instagram.com/reel/DgPKhD2NiRc/"
+  },
+  {
+   "at": 1795765315000,
+   "views": 411,
+   "reach": 306,
+   "shares": 2,
+   "watch": 9,
+   "account": "connect.stack",
+   "title": "Firefox ke andar ab Mistral ka open-weight AI 🔥 Mozilla x Mistral deal, explained.",
+   "url": "https://www.instagram.com/reel/DgPKtabxQWI/"
+  },
+  {
+   "at": 1795765393000,
+   "views": 1186,
+   "reach": 1026,
+   "shares": 4,
+   "watch": 15.5,
+   "account": "thecontextworld",
+   "title": "Sandpapergate phir khula: ab 2017-18 Ashes bhi Cricket Australia ki jaanch mein 👀",
+   "url": "https://www.instagram.com/reel/DgPK2qHBwnV/"
+  },
+  {
+   "at": 1795765493000,
+   "views": 5087,
+   "reach": 4315,
+   "shares": 113,
+   "watch": 19.6,
+   "account": "connect.stack",
+   "title": "SAP 10,000 jobs kaatne ki soch raha hai. India mein kitne log affected ho sakte hain?",
+   "url": "https://www.instagram.com/reel/DgPLAq6BO07/"
+  },
+  {
+   "at": 1795813243000,
+   "views": 275,
+   "reach": 235,
+   "shares": 0,
+   "watch": 13.5,
+   "account": "thecontextworld",
+   "title": "NASA ne jaan-boojh kar ek asteroid se takkar maari thi. Ab Hera ne dikhaya: stadium jitna gaddh…",
+   "url": "https://www.instagram.com/reel/DgQmG8RRhGm/"
+  },
+  {
+   "at": 1795813346000,
+   "views": 326,
+   "reach": 299,
+   "shares": 1,
+   "watch": 5.6,
+   "account": "connect.stack",
+   "title": "AirPods Pro 3 ab sirf $149 😳 Apple ka Black Friday sale live hai (US, 27 Nov se)",
+   "url": "https://www.instagram.com/reel/DgQmSYrJojK/"
+  },
+  {
+   "at": 1795813473000,
+   "views": 115,
+   "reach": 107,
+   "shares": 0,
+   "watch": 6.6,
+   "account": "thecontextworld",
+   "title": "Sandpapergate pe phir baat hogi, ab 2017-18 Ashes bhi. Par koi saza nahi.",
+   "url": "https://www.instagram.com/reel/DgQmh25BJDR/"
+  },
+  {
+   "at": 1795814083000,
+   "views": 272,
+   "reach": 239,
+   "shares": 0,
+   "watch": 12.7,
+   "account": "connect.stack",
+   "title": "2 US states just took SpaceX to court over Grok's fake nude images. Here's what happened.",
+   "url": "https://www.instagram.com/reel/DgQnsRdu2lg/"
+  },
+  {
+   "at": 1795884396000,
+   "views": 1371,
+   "reach": 1085,
+   "shares": 3,
+   "watch": 19.8,
+   "account": "connect.stack",
+   "title": "Agar AI har job le le, toh saaman kharidega kaun? 🤔",
+   "url": "https://www.instagram.com/reel/DgStzQwhTvu/"
+  },
+  {
+   "at": 1795884726000,
+   "views": 1631,
+   "reach": 1412,
+   "shares": 1,
+   "watch": 15.7,
+   "account": "connect.stack",
+   "title": "GTA VI ki Lucia likhne wali writer ko itni hate mili ki usne X hi chhod diya.",
+   "url": "https://www.instagram.com/reel/DgSuc_oOxai/"
+  },
+  {
+   "at": 1795885348000,
+   "views": 19,
+   "reach": 14,
+   "shares": 0,
+   "watch": 4.7,
+   "account": "connect.stack",
+   "title": "Nvidia ka CEO gaya... aur sirf 11 din mein wapas aa gaya. Board ka yeh U-turn kyun matter karta…",
+   "url": "https://www.instagram.com/reel/DgSvlVEh3Gf/"
+  },
+  {
+   "at": 1795885429000,
+   "views": 1146,
+   "reach": 1035,
+   "shares": 1,
+   "watch": 5.9,
+   "account": "connect.stack",
+   "title": "Kya AI labs ke paas encryption todne wala raaz hai? Ek top computer scientist ko lagbhag pakka…",
+   "url": "https://www.instagram.com/reel/DgSvznEC6HP/"
+  },
+  {
+   "at": 1795885570000,
+   "views": 1578,
+   "reach": 1370,
+   "shares": 0,
+   "watch": 21.2,
+   "account": "thecontextworld",
+   "title": "Rishabh Pant ne fake naam \"Stan Stan\" se New Zealand ka club match khel liya 😂🏏",
+   "url": "https://www.instagram.com/reel/DgSwChNBOH3/"
+  },
+  {
+   "at": 1795885698000,
+   "views": 1236,
+   "reach": 1108,
+   "shares": 3,
+   "watch": 21.6,
+   "account": "thecontextworld",
+   "title": "Rahul Gandhi: \"850 represents the murder of Indian democracy.\" DMK: we support the bill. 28 Nov…",
+   "url": "https://www.instagram.com/reel/DgSwR-IINiH/"
+  },
+  {
+   "at": 1795890509000,
+   "views": 1268,
+   "reach": 1124,
+   "shares": 0,
+   "watch": 15.3,
+   "account": "thecontextworld",
+   "title": "Ramayana ne North America mein history bana di: million paar karne wali pehli Indian film 🏹",
+   "url": "https://www.instagram.com/reel/DgS5dkAymzj/"
+  },
+  {
+   "at": 1796121468000,
+   "views": 2508,
+   "reach": 2244,
+   "shares": 10,
+   "watch": 19.1,
+   "account": "thecontextworld",
+   "title": "\"Utna hi bolo jitna le paao\" – Gambhir ne commentators ko seedha 'NRI' bol diya 🎙️",
+   "url": "https://www.instagram.com/reel/DgZx_M8s5H2/"
+  },
+  {
+   "at": 1796121556000,
+   "views": 1377,
+   "reach": 1216,
+   "shares": 2,
+   "watch": 20.8,
+   "account": "thecontextworld",
+   "title": "Gambhir ne seedha ex-cricketers ko jawab diya: \"Unki opinions ki dressing room mein koi value n…",
+   "url": "https://www.instagram.com/reel/DgZyJVKOPMg/"
+  },
+  {
+   "at": 1796121754000,
+   "views": 1127,
+   "reach": 1025,
+   "shares": 0,
+   "watch": 17.7,
+   "account": "thecontextworld",
+   "title": "Kim Jong Un Beijing pahunche: 44 saal mein North Korea ke kisi leader ki pehli state visit 🇰🇵🇨🇳",
+   "url": "https://www.instagram.com/reel/DgZyh3oB3YK/"
+  },
+  {
+   "at": 1796127639000,
+   "views": 734,
+   "reach": 649,
+   "shares": 0,
+   "watch": 11.4,
+   "account": "connect.stack",
+   "title": "Nvidia ab space mein GPU bhej raha hai, SpaceX ke saath. Sach mein! 🚀",
+   "url": "https://www.instagram.com/reel/DgZ9whKR8X7/"
+  },
+  {
+   "at": 1796127781000,
+   "views": 1286,
+   "reach": 1119,
+   "shares": 0,
+   "watch": 15.1,
+   "account": "connect.stack",
+   "title": "Anthropic ne apna agla AI model late kar diya. Wajah: safety. 🛑",
+   "url": "https://www.instagram.com/reel/DgZ-A24JhO6/"
+  },
+  {
+   "at": 1796128560000,
+   "views": 1102,
+   "reach": 940,
+   "shares": 0,
+   "watch": 14.9,
+   "account": "connect.stack",
+   "title": "OpenAI ko $20 billion ka funding round close karne mein dikkat aa rahi hai? FT ki 1 Dec ki repo…",
+   "url": "https://www.instagram.com/reel/DgZ_gnUPbml/"
+  },
+  {
+   "at": 1796147932000,
+   "views": 208,
+   "reach": 184,
+   "shares": 0,
+   "watch": 8.5,
+   "account": "connect.stack",
+   "title": "Nvidia CEO Jensen Huang 1 Dec ko Congress ke saamne pesh hue. Wajah: ek affair aur spy ka shak.",
+   "url": "https://www.instagram.com/reel/DgakfbYT-x6/"
+  },
+  {
+   "at": 1796148074000,
+   "views": 261,
+   "reach": 233,
+   "shares": 0,
+   "watch": 8.4,
+   "account": "connect.stack",
+   "title": "2025 ki top 5 films? Sab purani franchise. Pop culture stuck kyun hai?",
+   "url": "https://www.instagram.com/reel/DgakvTOBfRr/"
+  },
+  {
+   "at": 1796148185000,
+   "views": 1127,
+   "reach": 990,
+   "shares": 0,
+   "watch": 10.4,
+   "account": "connect.stack",
+   "title": "Gemini mein ab ads aane wale hain. Aur ads aapki chat history dekh kar target honge?",
+   "url": "https://www.instagram.com/reel/Dgak8lLsDbi/"
+  },
+  {
+   "at": 1796148298000,
+   "views": 841,
+   "reach": 768,
+   "shares": 0,
+   "watch": 9.2,
+   "account": "connect.stack",
+   "title": "Anthropic ke shares IPO high ke paas wapas, traders ab aur badi jeet ka daaw laga rahe hain 📈",
+   "url": "https://www.instagram.com/reel/DgalKLHAyWZ/"
+  },
+  {
+   "at": 1796148936000,
+   "views": 1235,
+   "reach": 1140,
+   "shares": 0,
+   "watch": 13.7,
+   "account": "thecontextworld",
+   "title": "5 wicket lene ke baad bhi Akash Deep Christchurch Test beech mein kyun chhod gaye? 🏏",
+   "url": "https://www.instagram.com/reel/DgamZu7MSkM/"
+  },
+  {
+   "at": 1796149598000,
+   "views": 1353,
+   "reach": 1205,
+   "shares": 1,
+   "watch": 13.4,
+   "account": "thecontextworld",
+   "title": "Umpire Kettleborough ko aur unke bachchon ko death threats mile. Wajah? Bas India match haar ga…",
+   "url": "https://www.instagram.com/reel/DganowfBqt1/"
+  },
+  {
+   "at": 1796149847000,
+   "views": 143,
+   "reach": 129,
+   "shares": 1,
+   "watch": 8.7,
+   "account": "thecontextworld",
+   "title": "8 teams, sirf 4 tickets: World Cup Qualifier ki aakhri race 4 December se Nepal mein 🏏",
+   "url": "https://www.instagram.com/reel/DgaoIClBh3m/"
+  },
+  {
+   "at": 1796192577000,
+   "views": 129,
+   "reach": 108,
+   "shares": 1,
+   "watch": 10.1,
+   "account": "thecontextworld",
+   "title": "Warren Buffett nahi rahe. Berkshire Hathaway banane wale \"Oracle of Omaha\" 96 saal ke the.",
+   "url": "https://www.instagram.com/reel/Dgb5nLrz8wC/"
+  },
+  {
+   "at": 1796194481000,
+   "views": 136,
+   "reach": 129,
+   "shares": 0,
+   "watch": 17.4,
+   "account": "thecontextworld",
+   "title": "Ashwin bole: IPL paisa \"very, very, very well\" deta hai. Toh foreign players IPL kyun chhod rah…",
+   "url": "https://www.instagram.com/reel/Dgb9PxNp6K8/"
+  },
+  {
+   "at": 1796194925000,
+   "views": 1334,
+   "reach": 1171,
+   "shares": 1,
+   "watch": 19,
+   "account": "thecontextworld",
+   "title": "Baarish ne Test roka, toh New Zealand ke stars dressing room mein hi cricket khelne lage, aur K…",
+   "url": "https://www.instagram.com/reel/Dgb-FXlPcMf/"
+  },
+  {
+   "at": 1796197298000,
+   "views": 1346,
+   "reach": 1138,
+   "shares": 2,
+   "watch": 14.2,
+   "account": "connect.stack",
+   "title": "DeepSeek ne bahar ke investors ko mana kiya tha. Ab 2026 mein lagbhag $23 billion kyun juta rah…",
+   "url": "https://www.instagram.com/reel/DgcCnr1Skj8/"
+  },
+  {
+   "at": 1796197626000,
+   "views": 1155,
+   "reach": 1034,
+   "shares": 2,
+   "watch": 11.9,
+   "account": "connect.stack",
+   "title": "OpenAI ke models ne UK ka ab tak ka sabse mushkil cybersecurity test paas kar liya 🤯",
+   "url": "https://www.instagram.com/reel/DgcDPanTb4H/"
+  },
+  {
+   "at": 1796197835000,
+   "views": 1191,
+   "reach": 1034,
+   "shares": 0,
+   "watch": 12.3,
+   "account": "connect.stack",
+   "title": "Jensen Huang ne maana: Nvidia ke chips China pahunche. Pehle inkaar kiya tha.",
+   "url": "https://www.instagram.com/reel/DgcDo3XuZvw/"
+  },
+  {
+   "at": 1796206622000,
+   "views": 70,
+   "reach": 59,
+   "shares": 0,
+   "watch": 2,
+   "account": "syncartofficial",
+   "title": "Har cheez ko reason nahi chahiye. Kabhi kabhi visuals hi kaafi hain.",
+   "url": "https://www.instagram.com/reel/DgcUbiLhJvT/"
+  },
+  {
+   "at": 1796208654000,
+   "views": 124,
+   "reach": 115,
+   "shares": 0,
+   "watch": 3.3,
+   "account": "syncartofficial",
+   "title": "It breaks, it bounces, it comes back together. Watch it loop.",
+   "url": "https://www.instagram.com/reel/DgcYTr9PLVb/"
+  },
+  {
+   "at": 1796209887000,
+   "views": 198,
+   "reach": 154,
+   "shares": 0,
+   "watch": 6.1,
+   "account": "syncartofficial",
+   "title": "Dust that remembers it was a ring ✨ How many loops did you watch?",
+   "url": "https://www.instagram.com/reel/DgcaptTBHnV/"
+  },
+  {
+   "at": 1796210106000,
+   "views": 1204,
+   "reach": 1019,
+   "shares": 0,
+   "watch": 7.2,
+   "account": "syncartofficial",
+   "title": "One ball, one scale. Every bounce is the next note.",
+   "url": "https://www.instagram.com/reel/DgcbEX5vNqO/"
+  },
+  {
+   "at": 1796210453000,
+   "views": 271,
+   "reach": 206,
+   "shares": 0,
+   "watch": 4.3,
+   "account": "syncartofficial",
+   "title": "Every tile has a second colour underneath. Watch the centre.",
+   "url": "https://www.instagram.com/reel/Dgcbu6CNafW/"
+  },
+  {
+   "at": 1796211942000,
+   "views": 1195,
+   "reach": 1065,
+   "shares": 3,
+   "watch": 10.4,
+   "account": "connect.stack",
+   "title": "Amazon ne free coding AI Ergo launch kiya, aur Anthropic ko hi takkar de raha hai 👀",
+   "url": "https://www.instagram.com/reel/Dgcejxvhk27/"
+  },
+  {
+   "at": 1796212333000,
+   "views": 162524,
+   "reach": 126073,
+   "shares": 6651,
+   "watch": 16.5,
+   "account": "connect.stack",
+   "title": "Jio aur Accenture mil ke $480 million ka enterprise AI venture bana rahe hain 🚀",
+   "url": "https://www.instagram.com/reel/DgcfVHRBFF4/"
+  },
+  {
+   "at": 1796212894000,
+   "views": 1222,
+   "reach": 1061,
+   "shares": 0,
+   "watch": 19.6,
+   "account": "connect.stack",
+   "title": "Anthropic ka ek aur insider chhod gaya, aur jaate jaate warning de gaya.",
+   "url": "https://www.instagram.com/reel/DgcgW2hMujV/"
+  },
+  {
+   "at": 1796213735000,
+   "views": 1116,
+   "reach": 990,
+   "shares": 0,
+   "watch": 23.4,
+   "account": "thecontextworld",
+   "title": "Naqvi bole: \"Please let cricket remain cricket\" – India-Pakistan pe seedha message 🏏",
+   "url": "https://www.instagram.com/reel/Dgch3_hMeA3/"
+  },
+  {
+   "at": 1796235436000,
+   "views": 120,
+   "reach": 108,
+   "shares": 0,
+   "watch": 12.5,
+   "account": "thecontextworld",
+   "title": "Gambhir ke NRI jibe ke baad Gavaskar ne chuppi tod di, par jawab nahi diya.",
+   "url": "https://www.instagram.com/reel/DgdLZT1T47v/"
+  },
+  {
+   "at": 1796235580000,
+   "views": 797,
+   "reach": 728,
+   "shares": 0,
+   "watch": 7.7,
+   "account": "thecontextworld",
+   "title": "Sensex ek hi din mein 852 points gira, IT aur FMCG sabse zyada phisle 📉",
+   "url": "https://www.instagram.com/reel/DgdLohdNof5/"
+  },
+  {
+   "at": 1796274206000,
+   "views": 727,
+   "reach": 623,
+   "shares": 0,
+   "watch": 4.2,
+   "account": "connect.stack",
+   "title": "Google ka Gemini 4 Live ab 0.39 second mein jawab deta hai. Insaan se bhi tez? 🤯",
+   "url": "https://www.instagram.com/reel/DgeVTuyMsdd/"
+  },
+  {
+   "at": 1796277443000,
+   "views": 667,
+   "reach": 561,
+   "shares": 5,
+   "watch": 5.1,
+   "account": "connect.stack",
+   "title": "Anthropic ab Karnataka ke 1,000 college students ko free AI sikhayega. Aapke college ko kya mil…",
+   "url": "https://www.instagram.com/reel/DgebgWlNkLP/"
+  },
+  {
+   "at": 1796277669000,
+   "views": 1127,
+   "reach": 983,
+   "shares": 0,
+   "watch": 7.7,
+   "account": "connect.stack",
+   "title": "Anthropic IPO ke 8 din baad CFO ne $75M ke shares bech diye. Red flag?",
+   "url": "https://www.instagram.com/reel/Dgeb7X1MPPk/"
+  },
+  {
+   "at": 1796284391000,
+   "views": 0,
+   "reach": 0,
+   "shares": 0,
+   "watch": 0,
+   "account": "thecontextworld",
+   "title": "Delimitation Bill pe Rajya Sabha mein hungama: debate raat 2 baje tak chali, House 11 baje phir…",
+   "url": "https://www.instagram.com/reel/Dgeou2ehrl0/"
+  },
+  {
+   "at": 1796284994000,
+   "views": 0,
+   "reach": 0,
+   "shares": 0,
+   "watch": 0,
+   "account": "syncartofficial",
+   "title": "Every drop finds its way to the same circle.",
+   "url": "https://www.instagram.com/reel/Dgep7dQOnsH/"
+  }
+ ],
+ "wall": [
+  {
+   "src": "media/hireme/reels/DgcfVHRBFF4.webp",
+   "title": "Jio aur Accenture mil ke $480 million ka enterprise AI venture bana rahe hain 🚀",
+   "views": 162524,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DgcfVHRBFF4/"
+  },
+  {
+   "src": "media/hireme/reels/DgPLAq6BO07.webp",
+   "title": "SAP 10,000 jobs kaatne ki soch raha hai. India mein kitne log affected ho sakte hain?",
+   "views": 5087,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DgPLAq6BO07/"
+  },
+  {
+   "src": "media/hireme/reels/DgSuc_oOxai.webp",
+   "title": "GTA VI ki Lucia likhne wali writer ko itni hate mili ki usne X hi chhod diya.",
+   "views": 1631,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DgSuc_oOxai/"
+  },
+  {
+   "src": "media/hireme/reels/DgStzQwhTvu.webp",
+   "title": "Agar AI har job le le, toh saaman kharidega kaun? 🤔",
+   "views": 1371,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DgStzQwhTvu/"
+  },
+  {
+   "src": "media/hireme/reels/DgcCnr1Skj8.webp",
+   "title": "DeepSeek ne bahar ke investors ko mana kiya tha. Ab 2026 mein lagbhag $23 billion kyun juta rah…",
+   "views": 1346,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DgcCnr1Skj8/"
+  },
+  {
+   "src": "media/hireme/reels/DfzbGDUGf1H.webp",
+   "title": "13 din mein $13,000? Matlab roz $1,000. Chalo math karte hain 👇",
+   "views": 1328,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DfzbGDUGf1H/"
+  },
+  {
+   "src": "media/hireme/reels/DgZ-A24JhO6.webp",
+   "title": "Anthropic ne apna agla AI model late kar diya. Wajah: safety. 🛑",
+   "views": 1286,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DgZ-A24JhO6/"
+  },
+  {
+   "src": "media/hireme/reels/Df0KrenJQ9W.webp",
+   "title": "Meta Muse ek AI model nahi, poori AI family hai. 816 billion parameters wala open model bhi.",
+   "views": 1284,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/Df0KrenJQ9W/"
+  },
+  {
+   "src": "media/hireme/reels/Df0O_DejWDX.webp",
+   "title": "Saal 2035. Tumhari job application reject hui… kisi HR ne nahi, ek AI ne. 😶",
+   "views": 1263,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/Df0O_DejWDX/"
+  },
+  {
+   "src": "media/hireme/reels/DgGAIYNlQQ_.webp",
+   "title": "Nvidia ka CEO sirf 11 din mein wapas aa gaya 😅",
+   "views": 1254,
+   "account": "connect.stack",
+   "url": "https://www.instagram.com/reel/DgGAIYNlQQ_/"
+  },
+  {
+   "src": "media/hireme/reels/Df124NzgauT.webp",
+   "title": "Gill ke paas 4 pace slots, aur 6 pacers race mein. \"Good kind of headache\" 🏏",
+   "views": 2644,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/Df124NzgauT/"
+  },
+  {
+   "src": "media/hireme/reels/DgZx_M8s5H2.webp",
+   "title": "\"Utna hi bolo jitna le paao\" – Gambhir ne commentators ko seedha 'NRI' bol diya 🎙️",
+   "views": 2508,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/DgZx_M8s5H2/"
+  },
+  {
+   "src": "media/hireme/reels/Df4nDCpgWt-.webp",
+   "title": "India U17 ne Palestine ko 4-1 se haraya, par match ke baad racism complaint file hui.",
+   "views": 1917,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/Df4nDCpgWt-/"
+  },
+  {
+   "src": "media/hireme/reels/DgE9HFBiSuq.webp",
+   "title": "India ne 720 run banaye, phir bhi Wellington Test draw. Gill ne ek ghanta pehle haath kyun mila…",
+   "views": 1806,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/DgE9HFBiSuq/"
+  },
+  {
+   "src": "media/hireme/reels/Df2jg-aCCHl.webp",
+   "title": "Dhoni ne 2026 mein ek bhi match nahi khela, phir bhi stadium yellow tha 💛",
+   "views": 1696,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/Df2jg-aCCHl/"
+  },
+  {
+   "src": "media/hireme/reels/Df7u639EVC4.webp",
+   "title": "Bumrah wapas aaye. NZ Tests mein pace attack ka asli imtihaan ab shuru.",
+   "views": 1653,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/Df7u639EVC4/"
+  },
+  {
+   "src": "media/hireme/reels/DgSwChNBOH3.webp",
+   "title": "Rishabh Pant ne fake naam \"Stan Stan\" se New Zealand ka club match khel liya 😂🏏",
+   "views": 1578,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/DgSwChNBOH3/"
+  },
+  {
+   "src": "media/hireme/reels/DgFHzj2mkV9.webp",
+   "title": "Ek Test mein do Indian shatak aur 720 run 🔥 Par KL Rahul ka 136 itihaas kyun hai?",
+   "views": 1464,
+   "account": "thecontextworld",
+   "url": "https://www.instagram.com/reel/DgFHzj2mkV9/"
+  },
+  {
+   "src": "media/hireme/reels/DgcbEX5vNqO.webp",
+   "title": "One ball, one scale. Every bounce is the next note.",
+   "views": 1204,
+   "account": "syncartofficial",
+   "url": "https://www.instagram.com/reel/DgcbEX5vNqO/"
+  },
+  {
+   "src": "media/hireme/reels/Dgcbu6CNafW.webp",
+   "title": "Every tile has a second colour underneath. Watch the centre.",
+   "views": 271,
+   "account": "syncartofficial",
+   "url": "https://www.instagram.com/reel/Dgcbu6CNafW/"
+  }
+ ],
+ "credits": [
+  "\"Jio LYF building\" by Nairspecht, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"Accenture Argentina\" by Roberto Fiadone, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"SAP AG headquarter Walldorf building 1\" by Vladislav Bezrukov, CC BY 2.0, via Wikimedia Commons",
+  "\"Christian Klein 2025\" by Norbert Steinhauser / SAP SE, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"Praha Stodulky Bucharova 11 Metronom SAP\" by JiriMatejicek, CC BY-SA 4.0, via Wikimedia Commons",
+  "Lucia Caminos images: Rockstar Games / Take-Two Interactive, via CBC News",
+  "\"Crowd inside nex shopping center 1\" by ProjectManhattan, CC BY-SA 3.0, via Wikimedia Commons",
+  "\"Empty shopping mall escalators black\", CC0, via rawpixel",
+  "\"KUKA industrial robotic arm performing The Beach by Roy Nachum - 10\" by Oleg Yunakov, CC BY-SA 4.0, via Wikimedia Commons",
+  "Liang Wenfeng photo: Business Today",
+  "DeepSeek app screenshot: 深度求索, Public domain, via Wikimedia Commons",
+  "Hangzhou: User:CatOnMars, CC BY 4.0, via Wikimedia Commons",
+  "NVIDIA H100: 极客湾Geekerwan, CC BY 3.0, via Wikimedia Commons",
+  "\"American Cash\" by Reworked, public domain, via Wikimedia Commons",
+  "\"Money-1428594 1920\" by Maklay62, CC0, via Wikimedia Commons",
+  "\"Federal Trade Commission Building\" by Carol M. Highsmith, public domain, via Wikimedia Commons",
+  "\"Blond young woman working on her laptop\" by Ivan Radic, CC BY 2.0, via Flickr",
+  "\"Dario Amodei at TechCrunch Disrupt 2023 02 (cropped)\" by TechCrunch, CC BY 2.0, via Wikimedia Commons",
+  "\"Dario Amodei at TechCrunch Disrupt 2023 02\" by TechCrunch, CC BY 2.0, via Wikimedia Commons",
+  "\"Dario Amodei at TechCrunch Disrupt 2023 01\" by TechCrunch, CC BY 2.0, via Wikimedia Commons",
+  "\"BalticServers data center\" by BalticServers.com, CC BY-SA 3.0, via Wikimedia Commons",
+  "Alexandr Wang, Chief A.I. Officer, Meta by Meta Platforms, Inc., CC BY-SA 4.0, via Wikimedia Commons",
+  "Aerial view of Facebook campus in Menlo Park, September 2019 by Pi.1415926535, CC BY-SA 3.0, via Wikimedia Commons",
+  "Mac Studio - 3 by KKPCW (Kyu3), CC BY-SA 4.0, via Wikimedia Commons",
+  "\"Empty office\" by Ged Carroll, CC BY 2.0, via Wikimedia Commons",
+  "\"Dario Amodei at TechCrunch Disrupt 2023\" by TechCrunch, CC BY 2.0, via Wikimedia Commons",
+  "\"Coding Programming\" by Tirza van Dijk, CC0, via StockSnap",
+  "\"Conferenceroom Meeting\" by Christina Morillo, CC0, via StockSnap",
+  "Jensen Huang: Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons",
+  "Colette Kress: SiliconANGLE theCUBE, CC BY 4.0, via Wikimedia Commons",
+  "NVIDIA Headquarters: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"Prince Shubman Gill\" by The Tigers Squadron, CC0, via Wikimedia Commons",
+  "\"Shubman Gill\" by CRICKETNEXT, CC BY 3.0, via Wikimedia Commons",
+  "\"Jasprit Bumrah in PMO New Delhi\" by Prime Minister's Office, GODL-India, via Wikimedia Commons",
+  "\"Rishabh Pant (29693622367) (cropped)\" by Ben Sutherland, CC BY 2.0, via Wikimedia Commons",
+  "\"Basin Reserve\" by PaddyBriggs, Public domain, via Wikimedia Commons",
+  "Gautam Gambhir at the Padma Shri ceremony: President's Secretariat / GODL-India",
+  "Hagley Oval, Christchurch: Michal Klajban / CC BY-SA 4.0",
+  "Gautam Gambhir: Blnguyen / CC BY-SA 3.0",
+  "\"Aerial View of Kuala Lumpur Stadium\" by flyviz, CC BY 3.0, via Wikimedia Commons",
+  "\"KLFA Stadium (14765)\" by Najwan555, CC BY 4.0, via Wikimedia Commons",
+  "India U17 team photo: MorungExpress (credited to AIFF)",
+  "\"New Zealand v India, 1st Test (November 2026) – 10 (cropped)\" by JaumeBG, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"New Zealand v India, 1st Test (November 2026) – 01\" by JaumeBG, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"New Zealand v India, 1st Test (November 2026) – 13\" by JaumeBG, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"New Zealand v India, 1st Test (November 2026) – 05\" by JaumeBG, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"MS Dhoni 2016\" by Amardeep Singh, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"Dhoni behind Stumps\" by Pulkitsinha, CC BY-SA 2.0, via Wikimedia Commons",
+  "\"IPL 2018 - CSK vs KXIP\" by Arjun1001, CC BY-SA 4.0, via Wikimedia Commons",
+  "\"MA Chidambaram Stadium In the Night during a CSK Game\" by BCCI/Sportzpics, CC BY-SA 3.0, via Wikimedia Commons",
+  "\"IPL T20 Chennai vs Kolkata\" by Chandrachoodan Gopalakrishnan, CC BY 3.0, via Wikimedia Commons",
+  "Jasprit Bumrah and India squad photos: Prime Minister's Office / GODL-India. Basin Reserve photo: Dave Morton / Public domain.",
+  "Rishabh Pant (Test whites): Photo: Sky Sports",
+  "Rishabh Pant (comic page): Prime Minister's Office, GODL-India, via Wikimedia Commons",
+  "Tom Latham: Robert Drummond, CC0, via Wikimedia Commons",
+  "Hagley Oval: Michal Klajban, CC BY-SA 4.0, via Wikimedia Commons",
+  "Hagley Park, Christchurch (aerial): Phillip Capper, CC BY 2.0, via Wikimedia Commons",
+  "JaumeBG / CC BY-SA 4.0 (Basin Reserve, 1st Test Nov 2026, 2 photos)",
+  "NAPARAZZI / CC BY-SA 2.0 (KL Rahul)",
+  "Storm machine / CC BY-SA 4.0 (KL Rahul)",
+  "Ben Sutherland / CC BY 2.0 (Rishabh Pant)"
+ ]
+}
